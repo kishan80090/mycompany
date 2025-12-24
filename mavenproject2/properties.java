@@ -10,6 +10,5 @@ public class properties {
         Scanner sc=new Scanner(System.in);
         String s=sc.nextLine().trim().toLowerCase();
         String name="";
-        
     }  
 }

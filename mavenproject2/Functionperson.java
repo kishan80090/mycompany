@@ -4,8 +4,8 @@
  */
 package com.mycompany.mavenproject2;
 
-/**
- *
- * @author HP
- */
-
+public class Functionperson {
+    public static void main(String[] args) {
+        
+    }
+}

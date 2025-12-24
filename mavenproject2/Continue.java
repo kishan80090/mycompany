@@ -9,12 +9,12 @@ public class Continue {
         int arr[]={1,2,3,-4,-6,7,9};
         for(int i=0;i<arr.length;i++){
             if(i<0){
-                continue;
+               continue;
             }
-if(i==0){
+    if(i==0){
     break;
-}
-System.out.print(i+" ");
+    }
+    System.out.print(i+" ");
         }
     }
 }

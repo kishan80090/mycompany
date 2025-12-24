@@ -43,17 +43,13 @@ public class Bank{
     }
     @Override
     public String toString(){
-//        String output=String.format("Customer : %s , Account (%s) , Balance (%s)",customer,account_no,balance);
-//        return output;
 return "customer "+customer+" ,account "+account_no+",balance : "+balance;
     }
     public static void main(String[] args){ 
         Bank b1=new Bank(new Person("Roshan","Varanasi","3426542398"),"256314",1000);
         System.out.println(b1);
         b1.deposit();
-//        System.out.println(b1);
         b1.withdraw();
-        
         System.out.println("Total Balance : "+b1.getBalance());
     }
 }
